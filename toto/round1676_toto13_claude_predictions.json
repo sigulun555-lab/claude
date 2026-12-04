@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3アプリ実ロジック再現版（predictScore + calculateOutcomeProbabilitiesCore V2）",
+  "generatedAt": "2026-12-04T13:09:11Z",
+  "round": 1676,
+  "marketType": "toto13(1X2)",
+  "deadlineAt": "2026-12-05T03:50:00Z",
+  "matchCount": 13,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。"
+  ],
+  "predictions": [
+    {
+      "round": 1676,
+      "matchNumber": 1,
+      "homeTeam": "ジェフユナイテッド千葉",
+      "awayTeam": "鹿島アントラーズ",
+      "probabilities": {
+        "0": 0.3365,
+        "1": 0.2547,
+        "2": 0.4088
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 2,
+      "homeTeam": "浦和レッズ",
+      "awayTeam": "名古屋グランパス",
+      "probabilities": {
+        "0": 0.184,
+        "1": 0.6675,
+        "2": 0.1486
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 3,
+      "homeTeam": "東京ヴェルディ",
+      "awayTeam": "京都サンガ",
+      "probabilities": {
+        "0": 0.3055,
+        "1": 0.1868,
+        "2": 0.5078
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 4,
+      "homeTeam": "セレッソ大阪",
+      "awayTeam": "水戸ホーリーホック",
+      "probabilities": {
+        "0": 0.42,
+        "1": 0.3295,
+        "2": 0.2506
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 5,
+      "homeTeam": "V・ファーレン長崎",
+      "awayTeam": "清水エスパルス",
+      "probabilities": {
+        "0": 0.266,
+        "1": 0.5453,
+        "2": 0.1888
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 6,
+      "homeTeam": "サンフレッチェ広島",
+      "awayTeam": "ヴィッセル神戸",
+      "probabilities": {
+        "0": 0.1416,
+        "1": 0.7274,
+        "2": 0.131
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 7,
+      "homeTeam": "ガンバ大阪",
+      "awayTeam": "横浜F・マリノス",
+      "probabilities": {
+        "0": 0.4432,
+        "1": 0.2658,
+        "2": 0.291
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 8,
+      "homeTeam": "柏レイソル",
+      "awayTeam": "アビスパ福岡",
+      "probabilities": {
+        "0": 0.1225,
+        "1": 0.8252,
+        "2": 0.0523
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 9,
+      "homeTeam": "FC町田ゼルビア",
+      "awayTeam": "ファジアーノ岡山",
+      "probabilities": {
+        "0": 0.2111,
+        "1": 0.5464,
+        "2": 0.2424
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 10,
+      "homeTeam": "北海道コンサドーレ札幌",
+      "awayTeam": "アルビレックス新潟",
+      "probabilities": {
+        "0": 0.2687,
+        "1": 0.4895,
+        "2": 0.2418
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 11,
+      "homeTeam": "藤枝MYFC",
+      "awayTeam": "ブラウブリッツ秋田",
+      "probabilities": {
+        "0": 0.4072,
+        "1": 0.3803,
+        "2": 0.2125
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 12,
+      "homeTeam": "徳島ヴォルティス",
+      "awayTeam": "ジュビロ磐田",
+      "probabilities": {
+        "0": 0.4402,
+        "1": 0.2508,
+        "2": 0.309
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    },
+    {
+      "round": 1676,
+      "matchNumber": 13,
+      "homeTeam": "ベガルタ仙台",
+      "awayTeam": "湘南ベルマーレ",
+      "probabilities": {
+        "0": 0.1645,
+        "1": 0.6777,
+        "2": 0.1577
+      },
+      "predictedAt": "2026-12-04T13:09:11Z"
+    }
+  ]
+}
