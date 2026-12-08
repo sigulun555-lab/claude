@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3アプリ実ロジック再現版（predictScore + calculateOutcomeProbabilitiesCore V2）",
+  "generatedAt": "2026-12-08T13:11:04Z",
+  "round": 1677,
+  "marketType": "miniToto(1X2)",
+  "deadlineAt": "2026-12-09T08:50:00Z",
+  "matchCount": 5,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。",
+    "第1677回は通常toto13試合の開催が無く、mini toto A組（5試合）＋totoGOAL3のみの開催回です。"
+  ],
+  "predictions": [
+    {
+      "round": 1677,
+      "matchNumber": 1,
+      "homeTeam": "ガンバ大阪",
+      "awayTeam": "浦和レッズ",
+      "probabilities": {
+        "0": 0.4651,
+        "1": 0.2723,
+        "2": 0.2627
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 2,
+      "homeTeam": "FC町田ゼルビア",
+      "awayTeam": "東京ヴェルディ",
+      "probabilities": {
+        "0": 0.2118,
+        "1": 0.6109,
+        "2": 0.1773
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 3,
+      "homeTeam": "京都サンガ",
+      "awayTeam": "サンフレッチェ広島",
+      "probabilities": {
+        "0": 0.3968,
+        "1": 0.3113,
+        "2": 0.2918
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 4,
+      "homeTeam": "鹿島アントラーズ",
+      "awayTeam": "セレッソ大阪",
+      "probabilities": {
+        "0": 0.2054,
+        "1": 0.5777,
+        "2": 0.2169
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 5,
+      "homeTeam": "柏レイソル",
+      "awayTeam": "ファジアーノ岡山",
+      "probabilities": {
+        "0": 0.1937,
+        "1": 0.5797,
+        "2": 0.2266
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    }
+  ]
+}

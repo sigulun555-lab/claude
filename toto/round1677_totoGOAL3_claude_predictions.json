@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3-Engine v1 (poisson base + goalDist blend + consistency spread adjust)",
+  "generatedAt": "2026-12-08T13:11:04Z",
+  "round": 1677,
+  "marketType": "totoGOAL3",
+  "deadlineAt": "2026-12-09T08:50:00Z",
+  "matchCount": 3,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。"
+  ],
+  "predictions": [
+    {
+      "round": 1677,
+      "matchNumber": 1,
+      "team": "ガンバ大阪",
+      "opponent": "浦和レッズ",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.2381,
+        "1": 0.34,
+        "2": 0.2439,
+        "3": 0.1779
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 1,
+      "team": "浦和レッズ",
+      "opponent": "ガンバ大阪",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.2519,
+        "1": 0.346,
+        "2": 0.2389,
+        "3": 0.1632
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 2,
+      "team": "FC町田ゼルビア",
+      "opponent": "東京ヴェルディ",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.1363,
+        "1": 0.2644,
+        "2": 0.2646,
+        "3": 0.3346
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 2,
+      "team": "東京ヴェルディ",
+      "opponent": "FC町田ゼルビア",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.384,
+        "1": 0.3387,
+        "2": 0.1768,
+        "3": 0.1005
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 3,
+      "team": "京都サンガ",
+      "opponent": "サンフレッチェ広島",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.1415,
+        "1": 0.2713,
+        "2": 0.2665,
+        "3": 0.3207
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    },
+    {
+      "round": 1677,
+      "matchNumber": 3,
+      "team": "サンフレッチェ広島",
+      "opponent": "京都サンガ",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.1683,
+        "1": 0.2867,
+        "2": 0.2582,
+        "3": 0.2869
+      },
+      "predictedAt": "2026-12-08T13:11:04Z"
+    }
+  ]
+}
