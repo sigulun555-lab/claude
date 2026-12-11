@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3-Engine v1 (poisson base + goalDist blend + consistency spread adjust)",
+  "generatedAt": "2026-12-11T13:09:25Z",
+  "round": 1679,
+  "marketType": "totoGOAL3",
+  "deadlineAt": "2026-12-12T04:50:00Z",
+  "matchCount": 3,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。"
+  ],
+  "predictions": [
+    {
+      "round": 1679,
+      "matchNumber": 1,
+      "team": "セレッソ大阪",
+      "opponent": "FC町田ゼルビア",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.2471,
+        "1": 0.3439,
+        "2": 0.2405,
+        "3": 0.1685
+      },
+      "predictedAt": "2026-12-11T13:09:25Z"
+    },
+    {
+      "round": 1679,
+      "matchNumber": 1,
+      "team": "FC町田ゼルビア",
+      "opponent": "セレッソ大阪",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.1202,
+        "1": 0.2423,
+        "2": 0.2574,
+        "3": 0.3801
+      },
+      "predictedAt": "2026-12-11T13:09:25Z"
+    },
+    {
+      "round": 1679,
+      "matchNumber": 2,
+      "team": "浦和レッズ",
+      "opponent": "川崎フロンターレ",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.1484,
+        "1": 0.2628,
+        "2": 0.2536,
+        "3": 0.3352
+      },
+      "predictedAt": "2026-12-11T13:09:25Z"
+    },
+    {
+      "round": 1679,
+      "matchNumber": 2,
+      "team": "川崎フロンターレ",
+      "opponent": "浦和レッズ",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.1719,
+        "1": 0.3023,
+        "2": 0.2674,
+        "3": 0.2583
+      },
+      "predictedAt": "2026-12-11T13:09:25Z"
+    },
+    {
+      "round": 1679,
+      "matchNumber": 3,
+      "team": "名古屋グランパス",
+      "opponent": "水戸ホーリーホック",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.2416,
+        "1": 0.3374,
+        "2": 0.2416,
+        "3": 0.1795
+      },
+      "predictedAt": "2026-12-11T13:09:25Z"
+    },
+    {
+      "round": 1679,
+      "matchNumber": 3,
+      "team": "水戸ホーリーホック",
+      "opponent": "名古屋グランパス",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.2522,
+        "1": 0.3362,
+        "2": 0.2436,
+        "3": 0.168
+      },
+      "predictedAt": "2026-12-11T13:09:25Z"
+    }
+  ]
+}
