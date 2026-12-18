@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3-Engine v1 (poisson base + goalDist blend + consistency spread adjust)",
+  "generatedAt": "2026-12-18T13:05:34Z",
+  "round": 1682,
+  "marketType": "totoGOAL3",
+  "deadlineAt": "2026-12-19T10:00:00Z",
+  "matchCount": 3,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。"
+  ],
+  "predictions": [
+    {
+      "round": 1682,
+      "matchNumber": 1,
+      "team": "バイヤー・レヴァークーゼン",
+      "opponent": "アイントラハト・フランクフルト",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.0954,
+        "1": 0.1844,
+        "2": 0.21,
+        "3": 0.5102
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 1,
+      "team": "アイントラハト・フランクフルト",
+      "opponent": "バイヤー・レヴァークーゼン",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.2637,
+        "1": 0.3482,
+        "2": 0.2365,
+        "3": 0.1517
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 2,
+      "team": "ＳＣフライブルク",
+      "opponent": "シュツットガルト",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.1329,
+        "1": 0.2448,
+        "2": 0.2499,
+        "3": 0.3724
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 2,
+      "team": "シュツットガルト",
+      "opponent": "ＳＣフライブルク",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.3192,
+        "1": 0.3599,
+        "2": 0.2119,
+        "3": 0.109
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 3,
+      "team": "シャルケ０４",
+      "opponent": "ボルシア・メンヘングラードバッハ",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.5107,
+        "1": 0.3211,
+        "2": 0.1237,
+        "3": 0.0445
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 3,
+      "team": "ボルシア・メンヘングラードバッハ",
+      "opponent": "シャルケ０４",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.3291,
+        "1": 0.3551,
+        "2": 0.2071,
+        "3": 0.1087
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    }
+  ]
+}

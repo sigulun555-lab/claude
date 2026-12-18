@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3アプリ実ロジック再現版（predictScore + calculateOutcomeProbabilitiesCore V2）",
+  "generatedAt": "2026-12-18T13:05:34Z",
+  "round": 1682,
+  "marketType": "toto13(1X2)",
+  "deadlineAt": "2026-12-19T10:00:00Z",
+  "matchCount": 12,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。",
+    "第7試合（エルフェアスベルク vs ハンブルガー）は、アプリ側のteamDatabaseでエルフェアスベルクのstarPlayersが空配列([])のため、predictScore()内の平均計算（0除算）がNaNを返し、有効な予測値を得られませんでした。結果を見てから確率を直すことは行わない方針のため、この1試合は本ファイルに含めていません（アプリ本体のチームデータ修正は別タスクの担当であり、本タスクでは変更していません）。データ修正後、追記（append）で追加予定です。"
+  ],
+  "predictions": [
+    {
+      "round": 1682,
+      "matchNumber": 1,
+      "homeTeam": "バイヤー・レヴァークーゼン",
+      "awayTeam": "アイントラハト・フランクフルト",
+      "probabilities": {
+        "0": 0.1355,
+        "1": 0.752,
+        "2": 0.1125
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 2,
+      "homeTeam": "マインツ０５",
+      "awayTeam": "１．ＦＣケルン",
+      "probabilities": {
+        "0": 0.4281,
+        "1": 0.3204,
+        "2": 0.2515
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 3,
+      "homeTeam": "ＳＣフライブルク",
+      "awayTeam": "シュツットガルト",
+      "probabilities": {
+        "0": 0.1849,
+        "1": 0.6759,
+        "2": 0.1392
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 4,
+      "homeTeam": "ウニオン・ベルリン",
+      "awayTeam": "ホッフェンハイム",
+      "probabilities": {
+        "0": 0.4805,
+        "1": 0.2941,
+        "2": 0.2254
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 5,
+      "homeTeam": "シャルケ０４",
+      "awayTeam": "ボルシア・メンヘングラードバッハ",
+      "probabilities": {
+        "0": 0.3549,
+        "1": 0.1697,
+        "2": 0.4754
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 6,
+      "homeTeam": "ＦＣアウグスブルク",
+      "awayTeam": "ＳＣパーダーボルン",
+      "probabilities": {
+        "0": 0.191,
+        "1": 0.7232,
+        "2": 0.0857
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 8,
+      "homeTeam": "ＲＢライプツィヒ",
+      "awayTeam": "ボルシア・ドルトムント",
+      "probabilities": {
+        "0": 0.1386,
+        "1": 0.7398,
+        "2": 0.1215
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 9,
+      "homeTeam": "ブライトンアンドホーヴアルビオン",
+      "awayTeam": "イプスウィッチ・タウン",
+      "probabilities": {
+        "0": 0.1657,
+        "1": 0.711,
+        "2": 0.1232
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 10,
+      "homeTeam": "マンチェスター・シティ",
+      "awayTeam": "ハル・シティ",
+      "probabilities": {
+        "0": 0.1965,
+        "1": 0.6254,
+        "2": 0.1781
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 11,
+      "homeTeam": "リヴァプール",
+      "awayTeam": "トテナム・ホットスパー",
+      "probabilities": {
+        "0": 0.3566,
+        "1": 0.4027,
+        "2": 0.2407
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 12,
+      "homeTeam": "リーズ・ユナイテッド",
+      "awayTeam": "フラム",
+      "probabilities": {
+        "0": 0.2413,
+        "1": 0.5439,
+        "2": 0.2148
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    },
+    {
+      "round": 1682,
+      "matchNumber": 13,
+      "homeTeam": "ＡＦＣボーンマウス",
+      "awayTeam": "コヴェントリー・シティ",
+      "probabilities": {
+        "0": 0.2711,
+        "1": 0.5253,
+        "2": 0.2035
+      },
+      "predictedAt": "2026-12-18T13:05:34Z"
+    }
+  ]
+}
