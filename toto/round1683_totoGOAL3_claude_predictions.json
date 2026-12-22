@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3-Engine v1 (poisson base + goalDist blend + consistency spread adjust)",
+  "generatedAt": "2026-12-22T13:23:25Z",
+  "round": 1683,
+  "marketType": "totoGOAL3",
+  "deadlineAt": "2026-12-23T09:20:00Z",
+  "matchCount": 3,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。"
+  ],
+  "predictions": [
+    {
+      "round": 1683,
+      "matchNumber": 1,
+      "team": "FC町田ゼルビア",
+      "opponent": "柏レイソル",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.1305,
+        "1": 0.2569,
+        "2": 0.2626,
+        "3": 0.3500
+      },
+      "predictedAt": "2026-12-22T13:23:25Z"
+    },
+    {
+      "round": 1683,
+      "matchNumber": 1,
+      "team": "柏レイソル",
+      "opponent": "FC町田ゼルビア",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.1565,
+        "1": 0.2872,
+        "2": 0.2675,
+        "3": 0.2888
+      },
+      "predictedAt": "2026-12-22T13:23:25Z"
+    },
+    {
+      "round": 1683,
+      "matchNumber": 2,
+      "team": "サンフレッチェ広島",
+      "opponent": "ガンバ大阪",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.1090,
+        "1": 0.1950,
+        "2": 0.2140,
+        "3": 0.4820
+      },
+      "predictedAt": "2026-12-22T13:23:25Z"
+    },
+    {
+      "round": 1683,
+      "matchNumber": 2,
+      "team": "ガンバ大阪",
+      "opponent": "サンフレッチェ広島",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.2977,
+        "1": 0.3565,
+        "2": 0.2167,
+        "3": 0.1292
+      },
+      "predictedAt": "2026-12-22T13:23:25Z"
+    },
+    {
+      "round": 1683,
+      "matchNumber": 3,
+      "team": "清水エスパルス",
+      "opponent": "鹿島アントラーズ",
+      "isHome": true,
+      "probabilities": {
+        "0": 0.3007,
+        "1": 0.3587,
+        "2": 0.2157,
+        "3": 0.1249
+      },
+      "predictedAt": "2026-12-22T13:23:25Z"
+    },
+    {
+      "round": 1683,
+      "matchNumber": 3,
+      "team": "鹿島アントラーズ",
+      "opponent": "清水エスパルス",
+      "isHome": false,
+      "probabilities": {
+        "0": 0.1314,
+        "1": 0.2628,
+        "2": 0.2649,
+        "3": 0.3408
+      },
+      "predictedAt": "2026-12-22T13:23:25Z"
+    }
+  ]
+}
