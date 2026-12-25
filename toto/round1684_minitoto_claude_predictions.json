@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 2,
+  "generatedBy": "Claude (totoGOAL 究極予想エンジン・自動配信)",
+  "modelName": "Claude-totoGOAL3アプリ実ロジック再現版（predictScore + calculateOutcomeProbabilitiesCore V2）",
+  "generatedAt": "2026-12-25T13:08:47Z",
+  "round": 1684,
+  "marketType": "miniToto(1X2)",
+  "deadlineAt": "2026-12-26T10:00:00Z",
+  "matchCount": 10,
+  "warnings": [
+    "このJSONは本番アプリ（Artifact）の予測モデル・補正ロジックを一切変更せず、ページ内のpredictScore()をそのまま呼び出して計算したものです。",
+    "締切前日22時の自動配信タスクによる生成です。",
+    "第1684回は通常toto13試合の開催が無く、mini toto A組（5試合）＋B組（5試合）＋totoGOAL3（指定3試合）のみの開催回です。",
+    "チェルシー・エヴァートン・サンダーランド・ニューカッスル・クリスタルパレス・ブレントフォード・ノッティンガムフォレストの7チームは、本番アプリのteamDatabaseに未登録だったため、タスク実行時にプレミアリーリーグ現在の順位表・ホーム/アウェイ成績（matchdaylab.eu、確認2026-12-22時点）をもとに基本データだけを追加して計算しました。負傷・出場停止情報の調査は本タスクの担当外です（別タスクの担当）。",
+    "アストン・ヴィラ・ハル・シティ・コヴェントリー等、teamDatabaseの既存エントリがプレミアリーリーグ戦線用に古い対戦成績のままのチームもあります（データ更新は別タスクの担当のため、このタスクでは修正していません）。"
+  ],
+  "predictions": [
+    {
+      "round": 1684,
+      "matchNumber": 1,
+      "homeTeam": "アストン・ヴィラ",
+      "awayTeam": "リーズ・ユナイテッド",
+      "probabilities": {
+        "0": 0.1768,
+        "1": 0.686,
+        "2": 0.1372
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 2,
+      "homeTeam": "フラム",
+      "awayTeam": "ブライトンアンドホーヴアルビオン",
+      "probabilities": {
+        "0": 0.3763,
+        "1": 0.2359,
+        "2": 0.3878
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 3,
+      "homeTeam": "イプスウィッチ・タウン",
+      "awayTeam": "ブレントフォード",
+      "probabilities": {
+        "0": 0.2527,
+        "1": 0.1531,
+        "2": 0.5942
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 4,
+      "homeTeam": "ハル・シティ",
+      "awayTeam": "リヴァプール",
+      "probabilities": {
+        "0": 0.4318,
+        "1": 0.2736,
+        "2": 0.2947
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 5,
+      "homeTeam": "コヴェントリー・シティ",
+      "awayTeam": "チェルシー",
+      "probabilities": {
+        "0": 0.4453,
+        "1": 0.2724,
+        "2": 0.2823
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 6,
+      "homeTeam": "エヴァートン",
+      "awayTeam": "サンダーランド",
+      "probabilities": {
+        "0": 0.2836,
+        "1": 0.5052,
+        "2": 0.2112
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 7,
+      "homeTeam": "トテナム・ホットスパー",
+      "awayTeam": "ＡＦＣボーンマウス",
+      "probabilities": {
+        "0": 0.4462,
+        "1": 0.276,
+        "2": 0.2778
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 8,
+      "homeTeam": "ニューカッスル",
+      "awayTeam": "マンチェスター・シティ",
+      "probabilities": {
+        "0": 0.3383,
+        "1": 0.2686,
+        "2": 0.3931
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 9,
+      "homeTeam": "クリスタルパレス",
+      "awayTeam": "アーセナル",
+      "probabilities": {
+        "0": 0.3508,
+        "1": 0.2523,
+        "2": 0.3969
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    },
+    {
+      "round": 1684,
+      "matchNumber": 10,
+      "homeTeam": "マンチェスター・ユナイテッド",
+      "awayTeam": "ノッティンガム・フォレスト",
+      "probabilities": {
+        "0": 0.2525,
+        "1": 0.5097,
+        "2": 0.2377
+      },
+      "predictedAt": "2026-12-25T13:08:47Z"
+    }
+  ]
+}
